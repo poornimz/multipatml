@@ -1,0 +1,79 @@
+{
+  "n_samples": 85206,
+  "class_distribution": {
+    "LOS": 35052,
+    "Multipath": 32702,
+    "NLOS": 17452
+  },
+  "confusion_matrix_ann_5fold": [
+    [
+      34708,
+      111,
+      233
+    ],
+    [
+      130,
+      32328,
+      244
+    ],
+    [
+      13,
+      23,
+      17416
+    ]
+  ],
+  "confusion_matrix_rf_5fold": [
+    [
+      34569,
+      194,
+      289
+    ],
+    [
+      195,
+      32227,
+      280
+    ],
+    [
+      415,
+      394,
+      16643
+    ]
+  ],
+  "global_5fold_summary": {
+    "ANN": {
+      "accuracy_mean": 0.9911508614970387,
+      "accuracy_std": 0.0013428773500898472,
+      "macro_f1_mean": 0.9902432963910268
+    },
+    "DT": {
+      "accuracy_mean": 0.9746027241878199,
+      "accuracy_std": 0.0005386624272926008,
+      "macro_f1_mean": 0.9708702546974225
+    },
+    "KNN": {
+      "accuracy_mean": 0.9408962077081459,
+      "accuracy_std": 0.0018919918639187766,
+      "macro_f1_mean": 0.9287223228013943
+    },
+    "LR": {
+      "accuracy_mean": 0.997746641416074,
+      "accuracy_std": 0.00039054524510445893,
+      "macro_f1_mean": 0.9976332927595035
+    },
+    "NB": {
+      "accuracy_mean": 0.8335211809350419,
+      "accuracy_std": 0.004053761495568858,
+      "macro_f1_mean": 0.8230633369444604
+    },
+    "RF": {
+      "accuracy_mean": 0.9792620228255704,
+      "accuracy_std": 0.0005143119925231032,
+      "macro_f1_mean": 0.9761527549434422
+    },
+    "SVM": {
+      "accuracy_mean": 0.9825599127850879,
+      "accuracy_std": 0.0010687706551009116,
+      "macro_f1_mean": 0.9803976592182714
+    }
+  }
+}

@@ -1,0 +1,22 @@
+# Virtual environments (stops the .venv_new Git warnings)
+.venv_new/
+.venv/
+venv/
+env/
+
+# Python cache & bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Project data and generated outputs (keep raw/large files out of Git)
+data/
+
+
+# IDE & OS files
+.vscode/
+.DS_Store
+Thumbs.db
